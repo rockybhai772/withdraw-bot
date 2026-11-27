@@ -1,0 +1,5 @@
+orders.json
+sent.json
+bot-24h.log
+__pycache__/
+*.log

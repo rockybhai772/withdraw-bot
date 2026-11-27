@@ -1,0 +1,1 @@
+{"build": {"builder": "NIXPACKS"}, "deploy": {"numReplicas": 1, "restartPolicyType": "ON_FAILURE", "startCommand": "python -u bot.py"}}
